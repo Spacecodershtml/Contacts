@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NVIDIA | Support & Contact</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+    <link rel="stylesheet" href="https://www.w3schools.com/w3css/4/w3.css">
+    
+    <style>
+        :root {
+            --nv-green: #76B900;
+            --nv-dark: #000000;
+            --nv-glass: rgba(255, 255, 255, 0.03);
+            --transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+        }
+
+        html { scroll-behavior: smooth; }
+        
+        body {
+            background-color: var(--nv-dark);
+            color: #ffffff;
+            font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+            margin: 0;
+            overflow-x: hidden;
+            border-left: 5px solid var(--nv-green);
+            background-image: radial-gradient(circle at 50% 50%, #111 0%, #000 100%);
+        }
+
+        /* --- LOADER --- */
+        #loader {
+            position: fixed;
+            top: 0; left: 0; width: 100%; height: 100%;
+            background: var(--nv-dark);
+            z-index: 9999;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            animation: fadeOut 1s forwards 1.5s;
+        }
+        @keyframes spin { to { transform: rotate(360deg); } }
+        @keyframes fadeOut { to { opacity: 0; visibility: hidden; } }
+
+        /* --- HERO --- */
+        .support-hero {
+            padding: 160px 10% 60px; /* Adjusted for nav bar */
+            text-align: center;
+            animation: slideUp 1s ease-out;
+        }
+        
+        .h1.uppercase {
+            font-size: clamp(32px, 8vw, 60px);
+            font-weight: 900;
+            text-transform: uppercase;
+            letter-spacing: 8px;
+            text-shadow: 0 0 30px rgba(118, 185, 0, 0.6);
+            margin: 0;
+            background: linear-gradient(90deg, #fff, var(--nv-green), #fff);
+            background-size: 200% auto;
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            animation: shine 3s linear infinite;
+        }
+        @keyframes shine { to { background-position: 200% center; } }
+        @keyframes slideUp { from { opacity: 0; transform: translateY(30px); } to { opacity: 1; transform: translateY(0); } }
+
+        /* --- CONTACT CARDS --- */
+        .contact-container {
+            max-width: 1200px;
+            margin: 60px auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 30px;
+            padding: 0 20px;
+        }
+
+        .contact-card {
+            background: var(--nv-glass);
+            backdrop-filter: blur(15px);
+            -webkit-backdrop-filter: blur(15px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            padding: 45px 30px;
+            border-radius: 20px;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+            transition: var(--transition);
+        }
+
+        .contact-card:hover { 
+            transform: translateY(-15px) scale(1.02);
+            border-color: var(--nv-green); 
+            box-shadow: 0 20px 40px rgba(118, 185, 0, 0.2), inset 0 0 20px rgba(118, 185, 0, 0.1);
+        }
+
+        .contact-card:hover i {
+            transform: rotateY(360deg);
+            color: #fff;
+            filter: drop-shadow(0 0 15px var(--nv-green));
+        }
+
+        .contact-card i { 
+            font-size: 55px; 
+            color: var(--nv-green); 
+            margin-bottom: 25px; 
+            transition: transform 0.8s ease; 
+        }
+
+        .contact-card h3 { 
+            font-size: 22px; 
+            text-transform: uppercase; 
+            letter-spacing: 2px; 
+            margin-bottom: 15px;
+            color: var(--nv-green);
+        }
+
+        .contact-card p { color: #ccc; line-height: 1.8; font-size: 15px; }
+
+        /* --- FOOTER --- */
+        footer {
+            padding: 80px 10% 40px;
+            text-align: center;
+            border-top: 1px solid rgba(255,255,255,0.05);
+            background: linear-gradient(to top, #050505, #000);
+            margin-top: 100px;
+        }
+
+        .social-links a { 
+            color: #777; 
+            font-size: 26px; 
+            margin: 0 18px; 
+            text-decoration: none; 
+            display: inline-block;
+            transition: var(--transition); 
+        }
+
+        .social-links a:hover { 
+            color: var(--nv-green); 
+            transform: translateY(-10px) rotate(15deg); 
+            text-shadow: 0 0 15px var(--nv-green);
+        }
+
+        .copyright { 
+            font-size: 12px; 
+            color: #555; 
+            margin-top: 30px; 
+            letter-spacing: 2px; 
+            text-transform: uppercase;
+        }
+
+        ::-webkit-scrollbar { width: 8px; }
+        ::-webkit-scrollbar-track { background: #000; }
+        ::-webkit-scrollbar-thumb { 
+            background: var(--nv-green); 
+            border-radius: 10px; 
+            box-shadow: 0 0 10px var(--nv-green);
+        }
+    </style>
+</head>
+<body>
+
+    <div class="w3-top" style="z-index:9999;">
+      <div class="w3-bar w3-black w3-card w3-padding">
+        <a href="https://spacecodershtml.github.io/index%20(3).html" class="w3-bar-item w3-button" style="background-color:#76b900; color:black; font-weight:bold; border-radius:4px;">← BACK TO HOME</a>
+        <span class="w3-bar-item w3-right w3-hide-small" style="color:#76b900; font-weight:900; letter-spacing:2px;">NVIDIA SUPPORT</span>
+      </div>
+    </div>
+
+    <div id="loader">
+        <div style="width: 50px; height: 50px; border: 3px solid transparent; border-top-color: var(--nv-green); border-radius: 50%; animation: spin 0.8s linear infinite;"></div>
+    </div>
+
+    <section class="support-hero">
+        <h1 class="h1 uppercase">NVIDIA Contact</h1>
+        <p style="color: var(--nv-green); font-weight: bold; letter-spacing: 4px; margin-top: 15px; opacity: 0.8;">PREMIUM HARDWARE SUPPORT</p>
+    </section>
+
+    <div class="contact-container">
+        <div class="contact-card">
+            <i class="fas fa-microchip"></i>
+            <h3>Corporate HQ</h3>
+            <p>2788 San Tomas Expressway<br>Santa Clara, CA 95051<br>United States</p>
+        </div>
+        
+        <div class="contact-card">
+            <i class="fas fa-headset"></i>
+            <h3>Direct Hotline</h3>
+            <p>Main Office: +1-408-486-2000<br>Toll Free Support: 1-800-797-6530</p>
+        </div>
+        
+        <div class="contact-card">
+            <i class="fas fa-at"></i>
+            <h3>Official Channels</h3>
+            <p>Technical: support@nvidia.com<br>Press/Media: info@nvidia.com</p>
+        </div>
+    </div>
+
+    <footer>
+        <div class="social-links">
+            <a href="https://www.facebook.com/NVIDIA/" target="_blank"><i class="fab fa-facebook-f"></i></a>
+            <a href="https://twitter.com/nvidia" target="_blank"><i class="fab fa-twitter"></i></a>
+            <a href="https://www.instagram.com/nvidia/" target="_blank"><i class="fab fa-instagram"></i></a>
+            <a href="https://www.youtube.com/user/nvidia" target="_blank"><i class="fab fa-youtube"></i></a>
+        </div>
+        <p class="copyright">© 2026 NVIDIA Corporation. All rights reserved.</p>
+    </footer>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const cards = document.querySelectorAll('.contact-card');
+            const observerOptions = { threshold: 0.1 };
+
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.style.opacity = "1";
+                        entry.target.style.transform = "translateY(0)";
+                    }
+                });
+            }, observerOptions);
+
+            cards.forEach(card => {
+                card.style.opacity = "0";
+                card.style.transform = "translateY(50px)";
+                card.style.transition = "all 0.8s ease-out";
+                observer.observe(card);
+            });
+        });
+    </script>
+</body>
+</html>
+
